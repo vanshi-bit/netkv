@@ -1,0 +1,10 @@
+build/
+*.o
+*.a
+*.snapshot
+netkv.snapshot
+
+# OS/editor
+.DS_Store
+.vscode/
+*.log
